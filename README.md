@@ -32,5 +32,7 @@ It does three things. It **takes the session's shape**, classifying it as exactl
 
 Since 0.2.0 the wiring step asks one more question first: *was it the turn or the ground?* A cost a more careful turn would have avoided gets a next-turn fix. A cost the environment imposes on anyone — a file that is hard to find, a mistake no check catches, a tool that is verbose by design, a fact the agent cannot reach — gets one of six named levers (navigation pointer, automated check, review-stage rule, steering trim, tool verbosity, information access) and the real file it lands in, most severe first.
 
+The rest of my skills and agents are listed at [nhg.design/skills](https://nhg.design/skills).
+
 ## License
 [MIT](LICENSE) © Rob Csaszar
